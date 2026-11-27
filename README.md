@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a5a,100:3b82c4&height=160&section=header&text=Ol%C3%A1%2C%20eu%20sou%20a%20J%C3%BAlia&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Estudante%20de%20computa%C3%A7%C3%A3o%20em%20constante%20evolu%C3%A7%C3%A3o&descSize=16&descAlignY=60" alt="Cabeçalho com ondas" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b2a5a,100:3b82c4&height=160&section=header&text=Ol%C3%A1%2C%20eu%20sou%20J%C3%BAlia&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Estudante%20de%20computa%C3%A7%C3%A3o%20em%20constante%20evolu%C3%A7%C3%A3o&descSize=16&descAlignY=60" alt="Cabeçalho com ondas" width="100%"/>
 
 </div>
 
